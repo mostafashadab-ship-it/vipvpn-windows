@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "1.5.43",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.43.exe",
-  "notes": "Clicking the shortcut again brings the open window to the front.",
-  "notesFa": "با کلیک دوباره روی میانبر، همان پنجرهٔ باز بالا می‌آید.",
-  "sha256": "00ecdd08a92d4e4b48e3707ccd55f0e80cf242a28cde5f036a6692efa3c21427"
+  "versionCode": 66,
+  "versionName": "1.5.44",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.44.exe",
+  "notes": "Only one window stays open, also when started from the taskbar.",
+  "notesFa": "فقط یک پنجره باز می‌ماند، حتی از نوار وظیفه.",
+  "sha256": "9495ab362f477c3ab7263e117feda85511d5817f1fe30bffaeefab672e3515b3"
 }
