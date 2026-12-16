@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "1.5.34",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.34.exe",
-  "notes": "Fixed: update stuck at 100% and not installing. Update button alternates with 'Update is here!'.",
-  "notesFa": "درست شد: آپدیت روی ۱۰۰٪ گیر می‌کرد و نصب نمی‌شد. دکمه بروزرسانی مثل اندروید «آپدیت اومد 🎉» نشان می‌دهد.",
-  "sha256": "9afb0b6f3f74f5d9e5225d90abb2f1e9ea50d88a6ed9996959d2050e87a6a54a"
+  "versionCode": 59,
+  "versionName": "1.5.37",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.37.exe",
+  "notes": "After an update the old window closes by itself. Servers with no ping go to the end. Update install fixed.",
+  "notesFa": "بعد از آپدیت پنجره قبلی خودش بسته می‌شود. سرورهای بدون پینگ می‌روند آخر لیست. نصب آپدیت درست شد.",
+  "sha256": "dc57053b7a4fa04dcc725b5552ae1ec898a216e661f34e5963a34bf3e7da1b8e"
 }
