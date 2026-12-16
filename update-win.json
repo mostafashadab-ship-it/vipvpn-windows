@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "1.5.38",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.38.exe",
-  "notes": "Fixed: the app quit by itself after the computer woke from standby. Old window closes after an update.",
-  "notesFa": "درست شد: بعد از بیرون آمدن کامپیوتر از استندبای برنامه خودش بسته می‌شد و دیگر کار نمی‌کرد. پنجره قبلی بعد از آپدیت بسته می‌شود.",
-  "sha256": "b1f7cbea83e2a05092e376ab061d35df934af553858f4bcbc75dd61d2996a4b3"
+  "versionCode": 61,
+  "versionName": "1.5.39",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.39.exe",
+  "notes": "Removed the picture from the language screen. Standby fix, update fixes.",
+  "notesFa": "عکس صفحه انتخاب زبان حذف شد. رفع مشکل استندبای و آپدیت.",
+  "sha256": "85836f00da45307e13f2ba016063bfa8835cc751b185a62c94c947c1447622df"
 }
