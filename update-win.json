@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "1.5.37",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.37.exe",
-  "notes": "After an update the old window closes by itself. Servers with no ping go to the end. Update install fixed.",
-  "notesFa": "بعد از آپدیت پنجره قبلی خودش بسته می‌شود. سرورهای بدون پینگ می‌روند آخر لیست. نصب آپدیت درست شد.",
-  "sha256": "dc57053b7a4fa04dcc725b5552ae1ec898a216e661f34e5963a34bf3e7da1b8e"
+  "versionCode": 60,
+  "versionName": "1.5.38",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.38.exe",
+  "notes": "Fixed: the app quit by itself after the computer woke from standby. Old window closes after an update.",
+  "notesFa": "درست شد: بعد از بیرون آمدن کامپیوتر از استندبای برنامه خودش بسته می‌شد و دیگر کار نمی‌کرد. پنجره قبلی بعد از آپدیت بسته می‌شود.",
+  "sha256": "b1f7cbea83e2a05092e376ab061d35df934af553858f4bcbc75dd61d2996a4b3"
 }
