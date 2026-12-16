@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "1.5.44",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.44.exe",
-  "notes": "Only one window stays open, also when started from the taskbar.",
-  "notesFa": "فقط یک پنجره باز می‌ماند، حتی از نوار وظیفه.",
-  "sha256": "9495ab362f477c3ab7263e117feda85511d5817f1fe30bffaeefab672e3515b3"
+  "versionCode": 67,
+  "versionName": "1.5.45",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.45.exe",
+  "notes": "The pinned taskbar icon is repaired automatically.",
+  "notesFa": "آیکون سنجاق‌شده در نوار وظیفه خودکار اصلاح می‌شود.",
+  "sha256": "3f0c265ab1e8b51281402f591f7bbdf1266f8bb36fafea845533cce6615db4bf"
 }
