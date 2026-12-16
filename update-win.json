@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.5.29",
-  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.29.exe",
-  "notes": "Like Android: a downloaded update is kept, download percent is shown, the update button blinks.",
-  "notesFa": "مثل اندروید: آپدیت دانلودشده دوباره دانلود نمی‌شود، درصد دانلود نمایش داده می‌شود و دکمهٔ بروزرسانی چشمک می‌زند.",
-  "sha256": "952a7d2928788ee04e854154be6c5a9d41bd8d85a13403c55f5754759b4af8f8"
+  "versionCode": 52,
+  "versionName": "1.5.30",
+  "winUrl": "https://raw.githubusercontent.com/mostafashadab-ship-it/vipvpn-windows/main/VIP%20VPN%201.5.30.exe",
+  "notes": "Update test.",
+  "notesFa": "آزمایش بروزرسانی.",
+  "sha256": "055d841531bbc884964cf23ddf3aaa15e8f7224ab50b3a82e7333d6a0072e7e0"
 }
